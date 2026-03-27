@@ -2,6 +2,14 @@
 name = "bitburn"
 version = "0.1.0"
 edition = "2021"
+description = "A bandwidth burn tool that downloads mirror files to saturate network links"
+authors = ["AprilNEA"]
+license = "MIT"
+repository = "https://github.com/AprilNEA/bitburn"
+homepage = "https://github.com/AprilNEA/bitburn"
+keywords = ["bandwidth", "benchmark", "network", "download", "mirror"]
+categories = ["command-line-utilities", "network-programming"]
+readme = "README.md"
 
 [dependencies]
 reqwest = { version = "0.12", features = ["stream"] }
